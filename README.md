@@ -166,9 +166,10 @@ A directory-by-directory index of the files in this repository. Select a file to
 - [Gateway API with NGF ](<Kubernetes/Day22/Gateway API with NGF.md>)
 - [Gateway API — Complete Reference Guide ](<Kubernetes/Day22/Gateway API — Complete Reference Guide.md>)
 ### EKS
-- [EKS-Cluster-Creation ](Kubernetes/EKS/EKS-Cluster-Creation.md )
-- [Pod-identity ](Kubernetes/EKS/Pod-identity.md )
-- [EKS-IRSA](/Kubernetes/EKS/EKS-IRSA.md)
+- [EKS-Cluster-Creation ](<Kubernetes/EKS/1. EKS-Cluster-Creation.md> )
+- [Pod-identity ](<Kubernetes/EKS/2. Pod-identity.md> )
+- [EKS-IRSA & OIDC Workflow](<Kubernetes/EKS/3. AWS IRSA & OIDC — Complete Authorization Workflow.md>)
+- [EKS-IRSA](<Kubernetes/EKS/4. EKS-IRSA.md>)
 
 ## Linux
 ### Day01
